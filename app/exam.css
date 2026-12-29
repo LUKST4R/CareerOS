@@ -1,0 +1,355 @@
+.visual-exam {
+  scroll-margin-top: 92px;
+  min-width: 0;
+}
+.visual-exam p {
+  font-size: 1rem;
+  line-height: 1.55;
+  margin: 4px 0;
+}
+.exam-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(112px, 0.4fr);
+  gap: 14px;
+}
+.exam-controls label,
+.exam-controls select {
+  min-width: 0;
+  max-width: 100%;
+}
+.exam-intro {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 24px;
+  border: 1px solid #cde7e8;
+  border-radius: 16px;
+  background: linear-gradient(112deg, #eefaf8, #f4f9fe);
+}
+.exam-intro .primary {
+  flex-shrink: 0;
+}
+.exam-intro small,
+.visual-exam .link {
+  font-size: 0.9rem;
+}
+.exam-intro .tags {
+  margin: 12px 0;
+  gap: 8px;
+}
+.exam-intro p {
+  font-size: 0.95rem;
+  color: #35515e;
+}
+.exam-tag {
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #c7dce0;
+  padding: 7px 12px;
+  color: #234957;
+  font-size: 0.9rem;
+}
+.exam-tag.on,
+.exam-tag:hover {
+  background: #0b6554;
+  color: #fff;
+}
+.exam-log {
+  padding: 10px 0;
+}
+.exam-sheet {
+  padding: clamp(14px, 2.4vw, 30px);
+  border-radius: 14px;
+  background: #e2f4fb;
+  color: #153548;
+  border: 1px solid #cae4ef;
+}
+.exam-sheet h3 {
+  line-height: 1.5;
+  font-size: 1.13rem;
+  letter-spacing: -0.01em;
+  white-space: pre-line;
+}
+.exam-diagram {
+  border-radius: 12px;
+  padding: 16px;
+  display: grid;
+  place-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 18px 0 24px;
+  background: white;
+  border: 1px solid #d5e6ee;
+  overflow: hidden;
+}
+.visual-exam svg:not(.lucide) {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 500px;
+  min-width: 0;
+}
+.visual-exam svg line {
+  stroke: #496a7d;
+  stroke-width: 2;
+}
+.visual-exam svg text {
+  font:
+    600 19px Inter,
+    sans-serif;
+  fill: #123749;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.visual-exam svg .edge-label {
+  fill: #985212;
+  font-size: 17px;
+}
+.visual-exam svg .fig-node {
+  stroke: #157967;
+  stroke-width: 2;
+  fill: #f4fffb;
+}
+.visual-exam svg .fig-rank {
+  font-size: 14px;
+  fill: #356270;
+}
+.visual-exam svg .fig-node.root {
+  fill: #daf5e9;
+}
+.exam-sheet fieldset {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+}
+.exam-sheet legend {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+.exam-choices {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.exam-choices.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.exam-option {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 13px 15px;
+  cursor: pointer;
+  background: #ffffffec;
+  border: 1px solid #c2dbe3;
+  border-radius: 10px;
+  line-height: 1.55;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #193646;
+}
+.exam-option input {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  accent-color: #057957;
+  padding: 0;
+  margin: 0;
+}
+.exam-option b {
+  color: #496879;
+  font-size: 0.95rem;
+}
+.exam-option span {
+  white-space: pre-wrap;
+}
+.exam-option svg:not(.lucide) {
+  flex: 1;
+  max-height: 210px;
+}
+.exam-option:has(input:enabled):hover,
+.exam-option.selected {
+  background: #f7fdff;
+  box-shadow: inset 0 0 0 1px #247ba0;
+  border-color: #247ba0;
+}
+.exam-option.yes {
+  background: #e8fff3;
+  border-color: #119566;
+  box-shadow: inset 0 0 0 1px #119566;
+}
+.exam-option.no {
+  background: #fff2ec;
+  border-color: #c66137;
+}
+.exam-sheet fieldset:disabled label {
+  cursor: default;
+}
+.exam-feedback {
+  padding: 16px 18px;
+  border-radius: 10px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.exam-feedback.good {
+  color: #065941;
+  background: #ebfbf2;
+}
+.exam-feedback.bad {
+  color: #903913;
+  background: #fff3ec;
+}
+.exam-feedback p {
+  color: inherit;
+}
+.fig-scroll {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  padding: 6px 0;
+}
+.fig-array {
+  display: flex;
+  justify-content: center;
+  width: fit-content;
+  margin: auto;
+}
+.fig-array span {
+  display: grid;
+  text-align: center;
+  min-width: 43px;
+  gap: 6px;
+}
+.fig-array small {
+  font-size: 14px;
+  color: #496879;
+}
+.fig-array b {
+  padding: 9px;
+  font:
+    600 17px Consolas,
+    monospace;
+  background: #eff7fa;
+  border: 1px solid #9dbdc7;
+  color: #143743;
+}
+.fig-array .active b {
+  color: #fff;
+  background: #087c67;
+}
+.fig-array .active small {
+  font-weight: bold;
+  color: #00664c;
+}
+.fig-table {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.fig-table td,
+.fig-table th {
+  color: #173e4b;
+  border: 1px solid #b5cfd7;
+  padding: 10px 16px;
+  font-size: 1rem;
+}
+.fig-table th {
+  background: #ecf7f7;
+  color: #07634e;
+}
+.fig-code {
+  color: #123d4c;
+  font:
+    500 1rem/1.65 Consolas,
+    monospace;
+  white-space: pre;
+  overflow: auto;
+  max-width: 100%;
+  padding: 0 15px;
+  border-left: 3px solid #68b7ad;
+}
+.fig-map {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  max-width: 620px;
+}
+.fig-map > b {
+  background: #0d6758;
+  color: white;
+  border-radius: 100px;
+  padding: 8px 18px;
+}
+.fig-map div {
+  padding: 12px 18px;
+  border: 1px solid #c1e0e4;
+  background: #f0fbfc;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .exam-intro {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .exam-controls {
+    grid-template-columns: minmax(0, 1fr) 120px;
+  }
+  .exam-controls label:first-child {
+    grid-column: span 2;
+  }
+  .exam-choices.two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .exam-sheet {
+    margin-inline: -10px;
+    padding: 12px;
+  }
+  .exam-diagram {
+    padding: 6px;
+  }
+  .exam-option {
+    padding: 11px 9px;
+    gap: 6px;
+  }
+  .fig-array span {
+    min-width: 32px;
+  }
+  .fig-array b {
+    padding: 6px;
+  }
+  .fig-table td,
+  .fig-table th {
+    padding: 7px;
+  }
+  .exam-intro {
+    padding: 14px;
+  }
+  .exam-controls {
+    gap: 8px;
+  }
+}
+.exam-model {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #e6f5fb;
+  border-left: 4px solid #337c9a;
+  border-radius: 10px;
+  color: #15394a;
+}
+.exam-model p {
+  font-size: 0.94rem;
+  margin: 3px 0 0;
+  color: #315560;
+}

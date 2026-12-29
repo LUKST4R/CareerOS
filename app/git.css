@@ -1,0 +1,367 @@
+.ghconnect {
+  padding: 18px 22px;
+}
+.ghconnect > .row {
+  gap: 16px;
+}
+.ghconnect > p {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.ghconnect small,
+.ghcards small,
+.emptygh small {
+  font-size: 14px;
+}
+.inkTile {
+  background: #172a2c;
+  color: white;
+  border-radius: 12px;
+  width: 43px;
+  height: 43px;
+}
+.gh-layout {
+  grid-template-columns: 1.55fr 1fr;
+  align-items: stretch;
+}
+.uploadzone,
+.emptygh {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 38px 26px;
+  min-height: 325px;
+  background: linear-gradient(180deg, #f6fcf9, #fff);
+  border: 1.5px dashed #96cfbb;
+}
+.uploadzone.over {
+  background: var(--pale);
+  border-color: #008960;
+}
+.uploadzone .buttons {
+  justify-content: center;
+  padding: 8px 0;
+}
+.uploadzone p,
+.emptygh p {
+  max-width: 440px;
+  font-size: 16px;
+}
+.uploadzone h2,
+.emptygh h2 {
+  font-size: 22px;
+}
+.uploadzone small {
+  font-size: 14px;
+}
+.dropicon {
+  display: grid;
+  place-items: center;
+  background: var(--pale);
+  color: var(--teal);
+  height: 72px;
+  width: 72px;
+  border-radius: 22px;
+  margin-bottom: 6px;
+  box-shadow: 0 0 0 7px #f4fcf8;
+}
+.ghguide {
+  align-items: flex-start;
+  gap: 13px;
+  border-top: 1px solid var(--line);
+  padding-top: 17px;
+}
+.ghguide .tile {
+  width: 37px;
+  height: 37px;
+  border-radius: 10px;
+}
+.ghguide svg {
+  height: 20px;
+}
+.ghguide b,
+.ghguide p {
+  font-size: 15px;
+}
+.ghguide p {
+  margin-top: 3px;
+  line-height: 1.5;
+}
+.gh-prepare {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+}
+.gh-prepare small {
+  font-size: 14px;
+}
+.mdeditor {
+  background: #f8fafb;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font:
+    14px/1.65 Consolas,
+    monospace;
+  min-height: 335px;
+}
+.filelist {
+  max-height: 230px;
+  overflow: auto;
+  border-top: 1px solid var(--line);
+}
+.filelist .row {
+  padding: 9px 0;
+  font-size: 14px;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.filelist small {
+  flex-shrink: 0;
+  font-size: 13px;
+}
+.skips {
+  color: #8e5307;
+}
+.ghform {
+  display: flex;
+  align-items: end;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.ghform label {
+  flex: 1;
+  min-width: 200px;
+}
+.ghform button {
+  height: 46px;
+}
+.ghcards {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ghcards article {
+  gap: 14px;
+}
+.ghcards .cardfoot {
+  margin-top: auto;
+}
+.ghcards p,
+.ghcards h2,
+.ghdetail,
+.ghdest {
+  overflow-wrap: anywhere;
+}
+.ghcards h2 {
+  font-size: 20px;
+  letter-spacing: -0.03em;
+}
+.ghcards .tag {
+  font-size: 13px;
+}
+.ghcards p {
+  font-size: 16px;
+}
+.ghcards .tile {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+}
+.ghfind {
+  position: relative;
+  max-width: 260px;
+  flex: 1;
+  min-width: 175px;
+}
+.ghfind svg {
+  position: absolute;
+  left: 11px;
+  top: 14px;
+}
+.ghfind input {
+  padding-left: 37px;
+}
+.ghgroup {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 15px;
+  font-size: 14px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+}
+.ghgroup span {
+  color: #425767;
+  overflow-wrap: anywhere;
+}
+.ghdetail .note p,
+.cvline p {
+  margin-top: 5px;
+  color: #344c49;
+  font-size: 16px;
+}
+.ghdetail .reading {
+  font:
+    14px/1.6 Consolas,
+    monospace;
+  background: var(--soft);
+  padding: 12px;
+}
+.cvline {
+  background: #f6f7fa;
+  padding: 18px;
+  border-radius: 12px;
+}
+.cvline small {
+  margin-top: 9px;
+}
+.ghdetail ul {
+  padding-left: 22px;
+  margin: 0;
+}
+.ghdetail li {
+  margin-block: 5px;
+}
+.gitsettings summary {
+  font-size: 14px;
+}
+.gh-layout ~ .error {
+  margin: 0;
+}
+@media (max-width: 1110px) {
+  .gh-layout,
+  .gh-prepare {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 740px) {
+  .ghcards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ghconnect,
+  .uploadzone {
+    padding: 20px;
+  }
+  .ghconnect .row .grow {
+    min-width: 150px;
+  }
+  .ghform button,
+  .ghform label {
+    width: 100%;
+  }
+  .ghgroup {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .ghfind {
+    max-width: none;
+  }
+  .ghconnect .inkTile {
+    display: none;
+  }
+  .ghconnect small {
+    font-size: 14px;
+  }
+}
+.filelist .file-choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  cursor: pointer;
+  font-weight: normal;
+}
+.filelist .file-choice input {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  margin: 0;
+  accent-color: var(--teal);
+}
+.filelist .file-choice input:not(:checked) + span {
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.git-permissions ol {
+  margin: 0;
+  padding-left: 1.4rem;
+  line-height: 1.55;
+}
+.git-permissions li + li {
+  margin-top: 0.5rem;
+}
+.git-permissions .secondary {
+  width: fit-content;
+}
+.ghsource {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  background: var(--soft);
+}
+.ghsource small {
+  display: block;
+  margin-top: 5px;
+}
+.repo-options {
+  margin: 0;
+  color: var(--teal);
+  font-size: 14px;
+}
+.repo-options p {
+  font-size: 14px;
+  margin-top: 8px;
+}
+.gh-mode button {
+  justify-content: center;
+  flex: 1 1 auto;
+}
+.gh-help {
+  display: grid;
+  gap: 10px;
+  padding: 14px 16px;
+  background: #f0faf6;
+  border: 1px solid #c9e8dc;
+  border-radius: 12px;
+  color: #204641;
+  overflow-wrap: anywhere;
+}
+.gh-help strong {
+  font-size: 15px;
+}
+.gh-help p,
+.gh-web ol {
+  margin: 0;
+  line-height: 1.55;
+  font-size: 14px;
+}
+.gh-help > .link,
+.gh-help > .secondary {
+  justify-self: start;
+}
+.gh-help a,
+.git-permissions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.gh-failure {
+  background: #fff9f5;
+  border-color: #f2d4bf;
+}
+.gh-web ol {
+  padding-left: 1.2rem;
+  color: #32414a;
+  margin: 10px 0;
+}
+.gh-web li + li {
+  margin-top: 6px;
+}
+.gh-web[open] {
+  border-left: 3px solid #9ed5bd;
+  padding-left: 12px;
+}

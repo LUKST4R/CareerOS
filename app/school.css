@@ -1,0 +1,231 @@
+.school,
+.school > *,
+.school label,
+.school select,
+.school input {
+  min-width: 0;
+  max-width: 100%;
+}
+.school .flex {
+  flex-wrap: wrap;
+}
+.school-two,
+.school-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.school-filters {
+  grid-template-columns: minmax(0, 3fr) minmax(85px, 0.6fr) minmax(130px, 1fr);
+}
+.school-filters label,
+.school-two label {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+.school .link.flex {
+  gap: 4px;
+}
+.course-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.course-search svg {
+  position: absolute;
+  left: 14px;
+  top: calc(50% - 9px);
+  color: var(--muted);
+}
+.course-search input {
+  width: 100%;
+  padding-left: 42px;
+}
+.school-feature,
+.subject-pick {
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: space-between;
+  overflow-wrap: anywhere;
+}
+.school-feature > div,
+.subject-pick > div {
+  display: grid;
+  gap: 5px;
+  flex: 1;
+}
+.school-feature {
+  background: linear-gradient(112deg, #0a554c, #007f69);
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 3px 6px #13564512;
+}
+.school-feature:hover {
+  background: #07574b;
+}
+.school-feature small {
+  color: #bdf1e7;
+}
+.school-feature strong {
+  font-size: 1.2rem;
+}
+.subject-pick:hover {
+  border-color: var(--teal);
+  background: #f0fbf7;
+}
+.subject-pick svg,
+.subject-pick span {
+  color: #077357;
+}
+.subject-pick span {
+  font-size: 0.875rem;
+}
+.school-title h1 {
+  margin: 5px 0 11px;
+}
+.school-title .buttons {
+  gap: 16px;
+}
+.school-title small,
+.subject-pick small {
+  font-weight: 550;
+  font-size: 0.84rem;
+  display: block;
+}
+.draw-frame {
+  width: 100%;
+  max-width: 580px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: 14px;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+.draw-frame figcaption {
+  font-size: 1rem;
+  font-weight: 650;
+  text-align: center;
+}
+.visual-exam .draw-edge {
+  paint-order: stroke;
+  stroke: white;
+  stroke-width: 6px;
+  stroke-linejoin: round;
+  fill: #0a6655;
+}
+.draw-steps,
+.draw-steps > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.draw-steps {
+  flex-wrap: wrap;
+}
+.draw-steps span {
+  padding: 11px 15px;
+  border: 1.5px solid #73b2a7;
+  background: #f1fcf8;
+  color: #104b48;
+  border-radius: 7px;
+  font-size: 1.05rem;
+  font-weight: 580;
+}
+.draw-matrix {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 27px;
+  padding: 10px 20px;
+  font: 1.25rem/1.5 monospace;
+  text-align: right;
+}
+.draw-matrix:before,
+.draw-matrix:after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 8px;
+  border: 2px solid #286453;
+  border-right: 0;
+}
+.draw-matrix:after {
+  inset: 0 0 0 auto;
+  transform: rotate(180deg);
+}
+.school .exam-controls {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(115px, 0.5fr);
+}
+.school .exam-intro > div {
+  min-width: 0;
+  flex: 1;
+}
+.exam-tag {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .school .exam-controls {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 720px) {
+  .school-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .school-filters label:first-child {
+    grid-column: span 2;
+  }
+  .school-two {
+    grid-template-columns: 1fr;
+  }
+  .subject-pick,
+  .school-feature {
+    padding: 14px;
+  }
+  .school .exam-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 14px;
+  }
+  .school .exam-intro .primary {
+    grid-row: 1;
+    justify-self: start;
+  }
+  .draw-frame {
+    padding: 0;
+  }
+  .draw-steps span {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+  .visual-exam svg .draw-edge {
+    font-size: 20px;
+  }
+}
+@media (max-width: 490px) {
+  .school .exam-sheet .exam-diagram {
+    padding: 8px;
+  }
+  .school .fig-table td,
+  .school .fig-table th {
+    padding: 8px;
+  }
+}
+.exam-option .draw-frame {
+  min-width: 0;
+  max-width: 320px;
+}
+.exam-option .draw-frame svg text {
+  font-size: 27px;
+}
+.visual-exam .exam-option:has(.fig-array) {
+  min-width: 0;
+}
+.visual-exam .exam-choices:has(.fig-array) {
+  grid-template-columns: minmax(0, 1fr);
+}
